@@ -1,16 +1,23 @@
-## Hi there 👋
+# Zachary Stone
 
-<!--
-**ZStoneDPM/ZStoneDPM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend / Full-Stack Engineer. I build web and mobile products with React, Next.js, TypeScript, and React Native.
 
-Here are some ideas to get you started:
+**Stack:** TypeScript · React · Next.js · React Native / Expo · Node.js · PostgreSQL · Firebase · AWS (S3, Lambda, CloudFront) · Terraform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Live products** (via [Angel Arc Software](https://angelarcsoftware.com)):
+
+- [File Ascend](https://www.fileascend.com/zacharystone) — project portfolio and file management
+- [Comida Plus](https://comidaplus.com) — restaurant ordering
+- [Learnaroo Games](https://learnaroogames.com) — educational games
+- Trust Notes and One Percent Better — Expo / React Native apps on Google Play
+
+I work in an AI-augmented workflow: I direct Claude, Cursor agents, Codex, and MCP servers, and every change still goes through review and CI.
+
+
+
+
+
+
+
+
+

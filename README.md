@@ -12,12 +12,3 @@ Senior Frontend / Full-Stack Engineer. I build web and mobile products with Reac
 - Trust Notes and One Percent Better — Expo / React Native apps on Google Play
 
 I work in an AI-augmented workflow: I direct Claude, Cursor agents, Codex, and MCP servers, and every change still goes through review and CI.
-
-
-
-
-
-
-
-
-
